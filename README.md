@@ -8,6 +8,8 @@
 
 Sirve para páginas que bloquean la selección, PDFs escaneados, capturas, videos, juegos, programas que no dejan copiar o cualquier imagen con texto.
 
+![Marcás una zona de la pantalla y el texto queda copiado](docs/capturas/screentotext-antes-y-despues.jpg)
+
 ## Qué hace
 
 - ⌨️ **Atajo de teclado global** (`Ctrl+Alt+T`): funciona desde cualquier programa, sin abrir nada.
